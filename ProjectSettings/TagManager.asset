@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Enemy
+  - Tree
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Dirt
+    uniqueID: 1249459137
+    locked: 0
+  - name: Dirt wall
+    uniqueID: 144469699
+    locked: 0
+  - name: Water
+    uniqueID: 4063416713
+    locked: 0
+  - name: Sand
+    uniqueID: 1308319163
+    locked: 0
+  - name: Ground
+    uniqueID: 2771768391
+    locked: 0
+  - name: Decor
+    uniqueID: 233944837
+    locked: 0
+  - name: Player
+    uniqueID: 2567348665
+    locked: 0
+  - name: UI
+    uniqueID: 1240839427
+    locked: 0
+  - name: Items
+    uniqueID: 2338397537
+    locked: 0
+  m_RenderingLayers:
+  - Default
